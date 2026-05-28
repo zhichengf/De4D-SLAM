@@ -13,19 +13,6 @@ The code, pretrained models, and detailed instructions will be open-sourced afte
 - Code: coming soon
 - Project page: coming soon
 
-## Planned Release
-
-We plan to release:
-
-- training and inference code
-- evaluation scripts
-- pretrained checkpoints
-- instructions for reproducing the main results
-
-## Citation
-
-If you find this work useful, please consider citing our paper.
-The BibTeX entry will be added after the final publication information is available.
 
 ## Contact
 
